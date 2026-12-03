@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An illustrated field guide to six dog breeds from Southeast Asia and Oceania.">
+  <title>Dogs of Southeast Asia &amp; Oceania</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top"><span aria-hidden="true">✿</span> The Canine Atlas</a>
+      <a href="#breeds">Browse breeds</a>
+    </div>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">An illustrated field guide</p>
+        <h1 id="page-title">Dogs of Southeast Asia <em>&amp; Oceania</em></h1>
+        <p>Meet six breeds with roots in Bali’s highlands, Thai villages, and the farms of Australia and New Zealand.</p>
+        <a class="hero-link" href="#breeds">Explore the breeds</a>
+      </div>
+      <figure>
+        <img src="./images/kelpie.webp" alt="Illustrated portrait of a chocolate Australian Kelpie in grassland" width="480" height="480" fetchpriority="high">
+        <figcaption>Australian Kelpie <span>Australia</span></figcaption>
+      </figure>
+    </section>
+    <section class="collection" id="breeds" aria-labelledby="collection-title">
+      <div class="wrap">
+        <h2 id="collection-title">Breed directory</h2>
+        <div class="toolbar" id="toolbar" hidden>
+          <div class="filters" role="group" aria-label="Filter by region">
+            <button type="button" data-region="all" aria-pressed="true">All breeds</button>
+            <button type="button" data-region="sea" aria-pressed="false">Southeast Asia</button>
+            <button type="button" data-region="oceania" aria-pressed="false">Oceania</button>
+          </div>
+          <label class="search">
+            <span>Search breeds</span>
+            <input type="search" id="query" placeholder="Breed, country, or trait">
+          </label>
+        </div>
+        <p class="count" id="results" role="status"></p>
+        <div class="grid" id="cards">
+          <article data-region="sea">
+            <img src="./images/ridgeback.webp" alt="Blue-gray Thai Ridgeback with upright ears" width="480" height="480" loading="lazy">
+            <div class="card-copy">
+              <p class="origin">Thailand <span>Southeast Asia</span></p>
+              <h3>Thai Ridgeback</h3>
+              <p>Historically used for hunting in eastern Thailand, this short-coated dog takes its name from the strip of hair that grows in the opposite direction along its back.</p>
+              <a href="https://kathailand.org/thairidgeback/?lang=en">Breed standard <span class="sr-only">for the Thai Ridgeback</span></a>
+            </div>
+          </article>
+          <article data-region="sea">
+            <img src="./images/bangkaew.webp" alt="Fluffy white-and-red Thai Bangkaew Dog with pointed ears" width="480" height="480" loading="lazy">
+            <div class="card-copy">
+              <p class="origin">Thailand <span>Southeast Asia</span></p>
+              <h3>Thai Bangkaew Dog</h3>
+              <p>A spitz from Bangkaew village in Phitsanulok Province. Its thick double coat forms a ruff around the neck, and the breed is known for being alert.</p>
+              <a href="https://www.fci.be/Nomenclature/Standards/358g05-en.pdf">Breed standard <span class="sr-only">for the Thai Bangkaew Dog</span></a>
+            </div>
+          </article>
+          <article data-region="sea">
+            <img src="./images/kintamani.webp" alt="White Kintamani-Bali Dog with a thick coat and pointed ears" width="480" height="480" loading="lazy">
+            <div class="card-copy">
+              <p class="origin">Indonesia <span>Southeast Asia</span></p>
+              <h3>Kintamani-Bali Dog</h3>
+              <p>Named for the Kintamani area of Bali, this mountain dog has upright ears, a double coat, and a plumed tail. The FCI recognizes the breed provisionally.</p>
+              <a href="https://www.fci.be/Nomenclature/Standards/362g05-en.pdf">Breed standard <span class="sr-only">for the Kintamani-Bali Dog</span></a>
+            </div>
+          </article>
+          <article data-region="oceania">
+            <img src="./images/cattle-dog.webp" alt="Blue-speckled Australian Cattle Dog with tan markings" width="480" height="480" loading="lazy">
+            <div class="card-copy">
+              <p class="origin">Australia <span>Oceania</span></p>
+              <h3>Australian Cattle Dog</h3>
+              <p>Developed to drive cattle in Australia, this compact, sturdy herder can have a blue or red-speckled coat. The blue variety is often called a Blue Heeler.</p>
+              <a href="https://www.fci.be/Nomenclature/Standards/287g01-en.pdf">Breed standard <span class="sr-only">for the Australian Cattle Dog</span></a>
+            </div>
+          </article>
+          <article data-region="oceania">
+            <img src="./images/kelpie.webp" alt="Chocolate Australian Kelpie with a short coat and prick ears" width="480" height="480" loading="lazy">
+            <div class="card-copy">
+              <p class="origin">Australia <span>Oceania</span></p>
+              <h3>Australian Kelpie</h3>
+              <p>A lithe sheepdog developed in Australia to work in open country and in yard pens. Its breed standard emphasizes stamina, agility, and a strong herding instinct.</p>
+              <a href="https://www.fci.be/Nomenclature/Standards/293g01-en.pdf">Breed standard <span class="sr-only">for the Australian Kelpie</span></a>
+            </div>
+          </article>
+          <article data-region="oceania">
+            <img src="./images/huntaway.webp" alt="Black-and-tan New Zealand Huntaway with hanging ears" width="480" height="480" loading="lazy">
+            <div class="card-copy">
+              <p class="origin">New Zealand <span>Oceania</span></p>
+              <h3>New Zealand Huntaway</h3>
+              <p>A working sheepdog that moves stock with a deep, sustained bark. Dogs New Zealand’s breed standard emphasizes working ability and allows a wide range of coats and sizes.</p>
+              <a href="https://nzkc.dogsnz.org.nz/breeds/info/nz-huntaway/535/general-information">Breed standard <span class="sr-only">for the New Zealand Huntaway</span></a>
+            </div>
+          </article>
+        </div>
+        <div class="empty" id="empty" hidden>
+          <h3>No breeds found</h3>
+          <p>Try another search or reset the filters.</p>
+          <button type="button" id="reset">Reset filters</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <span>The Canine Atlas</span>
+    <p>AI-generated breed illustrations. Breed standards are linked on each card.</p>
+  </footer>
+</body>
+</html>
